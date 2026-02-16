@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tech</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/media.css">
+  </head>
+  <body>
+
+    <!-- Enquiry Modal -->
+    <div class="modal fade" id="enquiry">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                <h1 class="modal-title fs-5" id="exampleModalLabel">Enquiry Now</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form action="" class="p-2">
+                        <h3>Book Your Free Class Now!</h3>
+                        <p>2 days of free demo classes without paying in advance!</p>
+                    
+                        <div>Name</div>
+                        <input type="text" class="form-control mb-3" placeholder="Enter Your Name">
+                    
+                        <div>Email</div>
+                        <input type="text" class="form-control mb-3" placeholder="Enter Your Email">
+                    
+                        <div>Phone</div>
+                        <div class="input-group mb-3">
+                        <span class="input-group-text">+91</span>
+                        <input type="text" class="form-control" placeholder="Enter Phone Number">
+                        </div>
+                    
+                        <button class="btn btn-primary w-100 mt-2">Register Now</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Enquiry Modal -->
+
+    <!-- Book Modal -->
+    <div class="modal fade" id="book">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Enquiry Now</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <form action="" class="p-2">
+                            <h3>Book Your Free Class Now!</h3>
+                            <p>2 days of free demo classes without paying in advance!</p>
+                        
+                            <div>Name</div>
+                            <input type="text" class="form-control mb-3" placeholder="Enter Your Name">
+                        
+                            <div>Email</div>
+                            <input type="text" class="form-control mb-3" placeholder="Enter Your Email">
+                        
+                            <div>Phone</div>
+                            <div class="input-group mb-3">
+                            <span class="input-group-text">+91</span>
+                            <input type="text" class="form-control" placeholder="Enter Phone Number">
+                            </div>
+                        
+                            <button class="btn btn-primary w-100 mt-2">Register Now</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+    </div>
+    <!-- Book Modal -->
+
+    <!-- Header Start --> 
+     <header class="container-fluid bg-secondary py-2 shadow-lg "> <!--position-sticky top-0 -->
+        <div class="container">
+            <div class="row align-items-center text-center">
+                <figure class="col-sm-4 mb-0 pb-0">
+                    <img class="btn-animate" src="./images/logo.jpg" alt="Logo" style="height: 50px;">
+                </figure>
+                <div class="col-sm-8 text-sm-end fixed-sm-b">
+                    <button type="button" class="btn btn-outline-success btn-animate px-3 py-2 "><i class="fa-brands fa-whatsapp"></i> Chat with Us</button>
+                    <button type="button" class="btn btn-outline-primary btn-sm btn-animate px-3 py-2 m-3"><i class="fa-solid fa-phone"></i> Call Us</button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Header End -->
+    <!-- Navbar -->
+     <div class="container-fluid">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container-fluid">
+                  <a class="navbar-brand" href="#"></a>
+                  <button class="navbar-toggler btn-animate " type="button" data-bs-toggle="offcanvas" data-bs-target="#mobilemenu">
+                    <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                      <li class="nav-item animate">
+                        <a class="nav-link active" href="#">Home</a>
+                      </li>
+                      <li class="nav-item animate">
+                        <a class="nav-link" href="#">AboutUs</a>
+                      </li>
+                      <li class="nav-item animate">
+                        <a class="nav-link" href="#">Courses</a>
+                      </li>
+                      <li class="nav-item animate">
+                        <a class="nav-link" href="#">Contact Us</a>
+                      </li>
+                      <li class="nav-item animate">
+                        <a class="nav-link" href="#">Services</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+            </nav>
+        </div>
+     </div>
+    <!-- Off canvas -->
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="mobilemenu">
+        <div class="offcanvas-header bg-secondary">
+            <a class="navbar-brand" href="#"><img src="./images/ws-cube-logo.svg" alt=""></a>
+          <button type="button" class="btn-close bg-white btn-animate" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="navbar-nav">
+                <li class="nav-item animate">
+                  <a class="nav-link" href="#">Home</a>
+                </li>
+                <li class="nav-item animate">
+                  <a class="nav-link " href="#">AboutUs</a>
+                </li>
+                <li class="nav-item animate">
+                  <a class="nav-link" href="#">Courses</a>
+                </li>
+                <li class="nav-item animate">
+                  <a class="nav-link" href="#">Contact Us</a>
+                </li>
+                <li class="nav-item animate">
+                  <a class="nav-link" href="#">Services</a>
+                </li>
+              </ul>
+        </div>
+      </div>
+      <!-- Off canvas end-->
+    <!-- Main Slider -->
+     <div class="container-fluid">
+        <div class="container-sm">
+            <div class="col-12">
+                <div id="carouselExampleRide" class="carousel slide" data-bs-ride="true">
+                    <div class="carousel-inner">
+                      <div class="carousel-item active">
+                        <div class="row justify-content-center align-items-center mx-3 my-2">
+                            <div class="col-6">
+                                <h2 class="fs-1">Go Digital<br>With Go GST Bill</h2>
+                                <p>It's easy and free to bring your business online with Go GST Bill - Free GST billing software
+                                    Create Your Free Account </p>
+                                <button class="btn btn-outline-primary border btn-animate fs-xs" type="button">Create Your Free Account</button>
+                            </div>
+                            <div class="col-6">
+                                <img src="https://gogstbill.com/wp-content/uploads/2024/01/newsize-digitalindia-copy.png" alt="" class="img-fluid">
+                            </div>
+                         </div> 
+                      </div>
+                      <div class="carousel-item">
+                        <div class="row justify-content-center align-items-center mx-3 my-2">
+                            <div class="col-6">
+                                <h2 class="fs-1">Go Digital<br>With Go GST Bill</h2>
+                                <p>It's easy and free to bring your business online with Go GST Bill - Free GST billing software
+                                    Create Your Free Account </p>
+                                <button class="btn btn-outline-primary border btn-animate fs-xs" type="button">Create Your Free Account</button>
+                            </div>
+                            <div class="col-6">
+                                <img src="https://gogstbill.com/wp-content/uploads/2024/01/newsize-digitalindia-copy.png" alt="" class="img-fluid">
+                            </div>
+                         </div> 
+                      </div>
+                      <div class="carousel-item">
+                        <div class="row justify-content-center align-items-center mx-3 my-2">
+                            <div class="col-6">
+                                <h2 class="fs-1">Go Digital<br>With Go GST Bill</h2>
+                                <p>It's easy and free to bring your business online with Go GST Bill - Free GST billing software
+                                    Create Your Free Account </p>
+                                <button class="btn btn-outline-primary border btn-animate fs-xs" type="button">Create Your Free Account</button>
+                            </div>
+                            <div class="col-6">
+                                <img src="https://gogstbill.com/wp-content/uploads/2024/01/newsize-digitalindia-copy.png" alt="" class="img-fluid">
+                            </div>
+                         </div> 
+                      </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="prev">
+                      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                      <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="next">
+                      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                      <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+     </div>
+    <!-- Main Slider End-->
+        
+    <!-- Banner Section -->
+     <section class="container-fluid mb-5">
+        <div class="container">
+            <div class="row justify-content-between">
+                <div class="col-md-6 mt-2">
+                    <div>
+                        <h1 class="fw-bold lh-base text-center">Career Opportunities <br> in <span class="text-blue myborder">Digital Marketing</span></h1>
+                        <p class="fw-bold text-center">Digital marketing course so good, you only pay-after-placement</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fa-solid fa-circle-check text-blue"></i> Specialization: Performance Marketing</li>
+                            <li><i class="fa-solid fa-circle-check text-blue"></i> Min salary of Rs 4.5 LPA</li>
+                            <li><i class="fa-solid fa-circle-check text-blue"></i> 50 seats only</li>
+                        </ul>
+                    </div>
+                    <div class="row justify-content-center">
+                        <div class="col-12 col-sm-6"><button data-bs-toggle="modal" data-bs-target="#book" class="mb-1 btn-100 btn btn-primary btn-animate">Book 2 Days Demo</button></div>
+                        <div class="col-12 col-sm-6"><button data-bs-toggle="modal" data-bs-target="#enquiry" class=" btn-100 btn border btn-animate"><i class="fa-solid fa-circle-down text-blue"></i> Download Curriculum</button></div>
+                    </div>
+                </div>
+                <div class="col-md-5 mt-3">
+                    <form action="" class="p-4 shadow-lg">
+                        <h3>Book Your Free Class Now!</h3>
+                        <p>2 days of free demo classes without paying in advance!</p>
+                        <div>Name </div><input type="text" class="form-control" placeholder="Enter Your Name">
+                        <div>Email</div><input type="text" class="form-control" placeholder="Enter Your Email">
+                        <div>
+                            <div>Phone</div>
+                            <div class="form-control">
+                                <span >+91</span>
+                                <input type="text" placeholder="Enter Phone Number" style="border: none; outline: none; display: inline; width: 65%;">
+                            </div>
+                          <button class="btn btn-primary btn-animate btn-100 btn-sm-100 mt-2 ">Register Now</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+     </section>
+     <!-- Banner Section End -->
+
+     <!-- Stats at the Bottom -->
+      <section class="container shadow-lg mt-2 mb-4 fw-bold">
+        <div class="row p-4 justify-content-between mx-auto text-center my-fs">
+            <div class="col-6 col-md-2"><h4>1000+    </h4><p>Students Trained</p></div>
+            <div class="col-6 col-md-2"><h4>₹4.5 LPA </h4><p>Students Trained</p></div>
+            <div class="col-6 col-md-2"><h4>320+     </h4><p>Recruiting Partners</p></div>
+            <div class="col-6 col-md-2"><h4>10:00 am </h4><p>Program Timings</p></div>
+            <div class="col-6 col-md-2"><h4>11th May </h4><p>Next Batch Starts</p></div>
+        </div>
+      </section>
+      <!-- Stats at the Bottom End-->
+
+      <!-- Highlights Section -->
+       <section class="container-fluid py-5" style="background: #f7faff;">
+            <div class="container i-blue">
+                <div class="row mb-4">
+                    <div class="col-12 my-fs-sm">
+                        <h2 class="fw-bold">Key Highlights of the Course</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra leo vestibulum at orci.</p>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12 col-md-6 col-lg-4" >
+                        <div class="p-4 shadow-lg rounded-4 m-1 row text-center align-items-center animate">
+                            <div class="col-3">
+                                <i class="fa-solid fa-clipboard-list fs-1"></i>
+                            </div>
+                            <div class="col-9 my-fs-sm">
+                                <h4>Assignments & Modules tests</h4>
+                                 <p>Test your knowledge</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4" >
+                        <div class="p-4 shadow-lg rounded-4 m-1 row text-center align-items-center animate">
+                            <div class="col-3">
+                                <i class="fa-solid fa-award fs-1"></i>
+                            </div>
+                            <div class="col-9 my-fs-sm">
+                                <h4>Industry-recognized Certification</h4>
+                                 <p>Stand out to your professional</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4" >
+                        <div class="p-4 shadow-lg rounded-4 m-1 row text-center align-items-center animate">
+                            <div class="col-3">
+                                <i class="fa-solid fa-video fs-1"></i>
+                            </div>
+                            <div class="col-9 my-fs-sm">
+                                <h4>Live Classes & Recorded Lectures</h4>
+                                 <p>Best of both worlds of learning</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4" >
+                        <div class="p-4 shadow-lg rounded-4 m-1 row text-center align-items-center animate">
+                            <div class="col-3">
+                                <i class="fa-solid fa-download fs-1"></i>
+                            </div>
+                            <div class="col-9 my-fs-sm">
+                                <h4>Downloadable Content</h4>
+                                 <p>With lifetime access</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4" >
+                        <div class="p-4 shadow-lg rounded-4 m-1 row text-center align-items-center animate">
+                            <div class="col-3">
+                                <i class="fa-solid fa-diagram-project fs-1"></i>
+                            </div>
+                            <div class="col-9 my-fs-sm">
+                                <h4>6 Industry Level Projects</h4>
+                                 <p>Get practical skills</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4" >
+                        <div class="p-4 shadow-lg rounded-4 m-1 row text-center align-items-center animate">
+                            <div class="col-3">
+                                <i class="fa-solid fa-question-circle fs-1"></i>
+                            </div>
+                            <div class="col-9 my-fs-sm">
+                                <h4>4 Live Doubt Clearing Session</h4>
+                                 <p>Gain a clear understanding</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="btn btn-primary btn-100 btn-sm-100 btn-animate my-3 ">Book Free Class</button>
+            </div>
+       </section>
+       <!-- Highlights Section End-->
+
+       <!-- Support Section -->
+         <section class="container-fluid my-1">
+            <div class="container shadow-lg rounded-4 p-4">
+                <div class="row justify-content-center align-items-center">
+                    <div class="col-md-4 text-center">
+                        <img src="https://gogstbill.com/wp-content/uploads/2022/09/portrait-of-happy-young-bearded-indian-man-smiling-2021-08-27-19-24-45-utc-removebg-preview.png" alt="">
+                    </div>
+                    <div class="col-md-8 text-center">
+                        <h2>Need help? We're here!</h2>
+                        <p>Whether you have questions about features, customizations, trials, pricing, need a demo, or anything else, our support team is ready to answer all your queries regarding our online GST billing software.</p>
+                        <button class="btn border shadow-lg btn-animate m-1">Contact Us</button>
+                        <button class="btn btn-outline-primary shadow-lg btn-animate m-1">Book Demo</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+         <!-- Support Section End-->
+
+        <!-- FAQ Section -->
+         <section class="container-fluid my-4">
+            <div class="container shadow-lg rounded-4 py-4">
+                <div class="row justify-content-center">
+                    <div class="col-12 col-lg-11">
+                        <h2 class="text-primary fw-bold">Digital Marketing Course</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                        <div class="accordion" id="accordionExample">
+                            <!-- faq-1 -->
+                            <div class="accordion-item mb-3">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button position-static text-blue" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">What is Web Development ?</button>
+                                </h2>
+                                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <strong>This is the first item's accordion body.</strong> It is shown by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It's also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                                    </div>
+                                </div>
+                            </div>
+            
+                            <!-- faq-2 -->
+                            <div class="accordion-item mb-3">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed position-static text-blue" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">What is Web Development ?</button>
+                                </h2>
+                                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <strong>This is the first item's accordion body.</strong> It is shown by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It's also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- faq-3 -->
+                            <div class="accordion-item mb-3">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed position-static text-blue" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">What is Web Development ?</button>
+                                </h2>
+                                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <strong>This is the first item's accordion body.</strong> It is shown by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It's also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- faq-4 -->
+                            <div class="accordion-item mb-3">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed position-static text-blue" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">What is Web Development ?</button>
+                                </h2>
+                                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <strong>This is the first item's accordion body.</strong> It is shown by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It's also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                                    </div>
+                                </div>
+                            </div>  
+                        </div>
+                    </div>
+                </div>
+            </div>
+         </section>
+         <!-- FAQ Section End-->
+
+         <!-- Tabs And Navs -->
+          <section class="container-fluid">
+            <div class="container my-4 i-blue">
+                <div class="row justify-content-center">
+                    <div class="col-lg-10 text-center">
+                        <h2 class="fw-bold">Curriculum of <br> Our Digital Marketing</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra.</p>
+                    </div>
+                </div>
+                <div class="row align-content-center justify-content-center">
+                    <div class="col-12">
+                        <ul class="nav nav-pills mb-3" id="pills-tab">
+                            <li class="nav-item" role="presentation">
+                              <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#intro" type="button" >Introduction</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                              <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill" data-bs-target="#case" type="button" >Case Studies</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                              <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#adsense" type="button" >Google AdSense</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#analytics" type="button" >Google Analytics</button>
+                              </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#seo" type="button" >SEO Mastery</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#blog" type="button" >Blog</button>
+                            </li>
+                        </ul>
+                      
+                        <div class="tab-content" id="pills-tabContent">
+                              <!-- Introduction (selected) -->
+                            <div class="tab-pane fade show active" id="intro" role="tabpanel" aria-labelledby="pills-home-tab" tabindex="0">
+                                <div class="row shadow-lg p-3 align-items-center">
+                                    <div class="col-lg-6">
+                                        <ul class="list-unstyled">
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> What is Digital Marketing?                  </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Requirement of Digital Marketing            </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Digital Marketing for Working Professionals </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Job opportunities in Digital Marketing      </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <ul class="list-unstyled">
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Scope of Digital Marketing               </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Latest Trends in Digital Marketing           </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Digital Marketing for Small, Medium, and Large Businesses</li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Job opportunities in Digital Marketing      </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                             <!-- Case Studies -->
+                            <div class="tab-pane fade" id="case" role="tabpanel" aria-labelledby="pills-profile-tab" tabindex="0">
+                                <div class="row shadow-lg p-3 align-items-center">
+                                    <div class="col-lg-6">
+                                        <ul class="list-unstyled">
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> What is Digital Marketing?                  </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Requirement of Digital Marketing            </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Digital Marketing for Working Professionals </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Job opportunities in Digital Marketing      </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <ul class="list-unstyled">
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Scope of Digital Marketing               </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Latest Trends in Digital Marketing           </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Digital Marketing for Small, Medium, and Large Businesses</li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Job opportunities in Digital Marketing      </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Google AdSense -->
+                            <div class="tab-pane fade" id="adsense" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="0">
+                                <div class="row shadow-lg p-3 align-items-center">
+                                    <div class="col-lg-6">
+                                        <ul class="list-unstyled">
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> What is Digital Marketing?                  </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Requirement of Digital Marketing            </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Digital Marketing for Working Professionals </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Job opportunities in Digital Marketing      </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <ul class="list-unstyled">
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Scope of Digital Marketing               </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Latest Trends in Digital Marketing           </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Digital Marketing for Small, Medium, and Large Businesses</li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Job opportunities in Digital Marketing      </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                             <!-- Google Analytics -->
+                            <div class="tab-pane fade" id="analytics" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="0">
+                                <div class="row shadow-lg p-3 align-items-center">
+                                    <div class="col-lg-6">
+                                        <ul class="list-unstyled">
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> What is Digital Marketing?                  </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Requirement of Digital Marketing            </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Digital Marketing for Working Professionals </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Job opportunities in Digital Marketing      </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <ul class="list-unstyled">
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Scope of Digital Marketing               </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Latest Trends in Digital Marketing           </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Digital Marketing for Small, Medium, and Large Businesses</li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Job opportunities in Digital Marketing      </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- SEO Mastery -->
+                            <div class="tab-pane fade" id="seo" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="0">
+                                <div class="row shadow-lg p-3 align-items-center">
+                                    <div class="col-lg-6">
+                                        <ul class="list-unstyled">
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> What is Digital Marketing?                  </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Requirement of Digital Marketing            </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Digital Marketing for Working Professionals </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Job opportunities in Digital Marketing      </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <ul class="list-unstyled">
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Scope of Digital Marketing               </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Latest Trends in Digital Marketing           </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Digital Marketing for Small, Medium, and Large Businesses</li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Job opportunities in Digital Marketing      </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Blog -->
+                            <div class="tab-pane fade" id="blog" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="0">
+                                <div class="row shadow-lg p-3 align-items-center">
+                                    <div class="col-lg-6">
+                                        <ul class="list-unstyled">
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> What is Digital Marketing?                  </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Requirement of Digital Marketing            </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Digital Marketing for Working Professionals </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Job opportunities in Digital Marketing      </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <ul class="list-unstyled">
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Scope of Digital Marketing               </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Latest Trends in Digital Marketing           </li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Digital Marketing for Small, Medium, and Large Businesses</li>
+                                            <li class="mb-2"><i class="fa-solid fa-circle-check"></i> Job opportunities in Digital Marketing      </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+          </section>
+          <!-- Tabs And Navs End-->
+
+          <!-- Career Options -->
+           <section class="container-fluid">
+                <div class="container i-blue">
+                    <div class="row">
+                        <div class="col-12 text-center">
+                            <h2 class="text-black fw-bold">Top career options in <br> Digital Marketing</h2>
+                            <p>Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra.</p>
+                        </div>
+                    </div>
+
+                    <div class="row justify-content-center">
+                        <div class="col-6 col-lg-3 shadow-lg rounded p-1">
+                            <div class="logo border shadow p-2 w-25 rounded text-center mb-2">
+                                <i class="fas fa-pen-nib"></i>
+                            </div>
+                            <h4>Content Marketer</h4>
+                            <p>Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra leo vestibulum at orci.</p>
+                        </div>
+                        <div class="col-6 col-lg-3 shadow-lg rounded p-1">
+                            <div class="logo border shadow p-2 w-25 rounded text-center mb-2">
+                                <i class="fab fa-yoast"></i>
+                            </div>
+                            <h4>SEO Specialist</h4>
+                            <p>Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra leo vestibulum at orci.</p>
+                        </div>
+                        <div class="col-6 col-lg-3 shadow-lg rounded p-1">
+                            <div class="logo border shadow p-2 w-25 rounded text-center mb-2">
+                                <i class="fas fa-share-alt"></i>
+                            </div>
+                            <h4>Social Media Manager</h4>
+                            <p>Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra leo vestibulum at orci.</p>
+                        </div>
+                        <div class="col-6 col-lg-3 shadow-lg rounded p-1">
+                            <div class="logo border shadow p-2 w-25 rounded text-center mb-2">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h4>Marketing Analyst</h4>
+                            <p>Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra leo vestibulum at orci.</p>
+                        </div>
+
+                    </div>
+                </div>
+           </section>
+           <!-- Career Options -->
+
+
+
+          <!-- Certification Section -->
+           <section class="container-fluid my-3">
+            <div class="container i-blue">
+                <h2 class="text-blue fw-bold">Our Certifications</h2>
+                <p>Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra leo vestibulum at orci.</p>
+                
+                <div class="row align-items-center">
+                    <div class="col-12 col-md-6">
+                        <div class="row justify-content-center">
+                            <div class="col-12 row align-items-center shadow-lg rounded-2 mb-2 p-2">
+                                <div class="col-2 fs-1 text-center">
+                                    <i class="fas fa-check-square"></i>
+                                </div>
+                                <div class="col-10">
+                                    <h4>Official And Verified</h4>
+                                    <p>Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra leo vestibulum at orci.</p>
+                                </div>
+                            </div>
+                            <div class="col-12 row align-items-center shadow-lg rounded-2 mb-2 p-2">
+                                <div class="col-2 fs-1 text-center">
+                                    <i class="fas fa-share-square"></i>
+                                </div>
+                                <div class="col-10">
+                                    <h4>Easily Shareable</h4>
+                                    <p>Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra leo vestibulum at orci.</p>
+                                </div>
+                            </div>
+                            <div class="col-12 row align-items-center shadow-lg rounded-2 mb-2 p-2">
+                                <div class="col-2 fs-1 text-center">
+                                    <i class="fas fa-sync-alt"></i>
+                                </div>
+                                <div class="col-10">
+                                    <h4>Career Shifting</h4>
+                                    <p>Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra leo vestibulum at orci.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 text-center">
+                        <img src="./images/certificated.webp" alt="" height="370px" class="w-100">
+                    </div>
+                </div>
+                <button class="btn btn-outline-primary m-2 animate">
+                    Book Free Class
+                </button>
+            </div>
+           </section>
+           <!-- Certification Section -->
+
+           <!-- Testimonial Section -->
+            <section class="container-fluid">
+                <div class="container i-blue">
+                    <div class="text-center ">
+                        <h2 class="fw-bold">What Our Students <br>Are Saying!</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra.</p>
+                    </div>
+                    <div class="row">
+                        <div class="col-sm-6 shadow-lg p-3">
+                            <div class="row justify-content-start">
+                                <div class="col-1 me-3">
+                                    <i class="fa-solid fa-circle-user big-icon pt-1"></i>
+                                </div>
+                                <div class="col-10">
+                                    <h6 class="fw-bold">Anisha Kumari</h6>
+                                    <p><i class="fas fa-calendar"></i> July 12, 2005</p>
+                                </div>
+                            </div>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium, earum. Magnam quo iste quia consequatur doloremque? Vitae numquam tempora dolores. </p>
+                        </div>
+                        <div class="col-sm-6 shadow-lg p-3">
+                            <div class="row justify-content-start">
+                                <div class="col-1 me-3">
+                                    <i class="fa-solid fa-circle-user big-icon pt-1"></i>
+                                </div>
+                                <div class="col-10">
+                                    <h6 class="fw-bold">Ritesh Kumar Soni</h6>
+                                    <p><i class="fas fa-calendar"></i> July 8, 2001</p>
+                                </div>
+                            </div>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium, earum. Magnam quo iste quia consequatur doloremque? Vitae numquam tempora dolores. </p>
+                        </div>
+                        
+                    </div>
+                   
+
+                </div>
+            </section>
+            <!-- Testimonial Section End-->
+
+            <!-- RTS Banner -->
+             <section class="container-fluid p-4">
+                <div class="container shadow-sm bg-blue rounded-3">
+                    <div class="p-5 text-white text-center">
+                        <h2 class="fs-1 fw-bold">Are You Ready To Start <br> Your Course?</h2>
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolore, tempore?</p>
+                        <button class="btn btn-outline-light fw-bold h-white animate">Book Free Class</button>
+                    </div>
+                </div>
+             </section>
+             <!-- RTS Banner -->
+
+             <!-- What Makes Special Section -->
+              <section class="container-fluid">
+                <div class="container">
+                    <p class="fs-1 fw-bold text-center">What Makes Us Special</p>
+                    <div class="row justify-content-between">
+                        <div class="col-5 col-md-2 m-1 text-center p-4 shadow-lg rounded-2 animate">
+                            <div class="mb-1"><i class="fa-solid fa-bag-shopping fs-1 text-blue  "></i></div>
+                            <div class="my-fs-sm">1 Click to Add<br>Customer / Vendor</div>
+                        </div>
+                        <div class="col-5 col-md-2 m-1 text-center p-4 shadow-lg rounded-2 animate">
+                            <div class="mb-1"><i class="fa-solid fa-solid fa-truck fs-1 text-blue"></i></div>
+                            <div class="my-fs-sm">E-Way Bill <br> & E-Invoice</div>
+                        </div>
+                        <div class="col-5 col-md-2 m-1 text-center p-4 shadow-lg rounded-2 animate">
+                            <div class="mb-1"><i class="fa-solid fa-solid fa-envelope fs-1 text-blue"></i></div>
+                            <div class="my-fs-sm">Share via on <br> WhatsApp, Email & SMS</div>
+                        </div>
+                        <div class="col-5 col-md-2 m-1 text-center p-4 shadow-lg rounded-2 animate">
+                            <div class="mb-1"><i class="fa-solid fa-solid fa-qrcode fs-1 text-blue"></i></div>
+                            <div class="my-fs-sm">Print UPI QR on Invoice</div>
+                        </div>
+                        <div class="col-5 col-md-2 m-1 text-center p-4 shadow-lg rounded-2 animate">
+                            <div class="mb-1"><i class="fa-solid fa-solid fa-users fs-1 text-blue"></i></div>
+                            <div class="my-fs-sm">Staff Account</div>
+                        </div>
+                    </div>
+                </div>
+              </section>
+              <!-- What Makes Special Section End-->
+
+
+               <!-- Top Companies -->
+                <section class="container-fluid">
+                    <div class="container p-5">
+                        <h2 class="text-center fw-bold">Top Companies Hiring Digital Marketing in India</h2>
+                        <div class="row justify-content-between text-center align-items-center">
+                            <div class="col-2">
+                                <img src="https://www.drupal.org/files/TCS_NewLogo_Final_RGB.png" alt="" class="w-100">
+                            </div>
+                            <div class="col-2">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNbAD2iOPk1Yk_7DDKy2A80Xdv2YF01Ny1kg&s" alt="" class="w-100">
+                            </div>
+                            <div class="col-2">
+                                <img src="https://5.imimg.com/data5/SELLER/Default/2022/7/TE/BG/VW/5571836/autodesk-software-500x500.png" alt="" class="w-100">
+                            </div>
+                            <div class="col-2">
+                                <img src="https://media.licdn.com/dms/image/v2/C4E0BAQHCJd4zt2wFmg/company-logo_200_200/company-logo_200_200/0/1630609958567/instamojo_logo?e=2147483647&v=beta&t=rmfObNVt3pbNC9EJgNBXMrwqfqWIxGAOqL42fnw1P14" alt="" class="w-100">
+                            </div>
+                            <div class="col-2">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Infosys_logo.svg/2560px-Infosys_logo.svg.png" alt="" class="w-100">
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- Top Companies End-->
+
+                <!-- Footer Section -->
+                <section class="container-fluid bg-secondary bg-blue">
+                    <div class="container pt-3 text-white">
+                        <div class="row">
+                            <div class="col-sm-6 col-md-3 mb-2">
+                                <h4 class="text-light fw-bold">Get in Touch</h4>
+                                <p>Sales & Support</p>
+                                <h5><i class="fa-brands fa-whatsapp text-success bg-light rounded-5 p-1"></i> 7004270485</h5>
+                                <p>(10 AM To 7 PM – Everyday)</p>
+                                <br>
+                                <p>Email <br> riteshsony2@gmail.com</p>
+                                <h3>Follow Us</h3>
+                                <div class="row">
+                                    <div class="col-2"><i class="fa-brands fa-facebook fs-2"></i></div>
+                                    <div class="col-2"><i class="fa-brands fa-x fs-2"></i></div>
+                                    <div class="col-2"><i class="fa-brands fa-linkedin fs-2"></i></div>
+                                    <div class="col-2"><i class="fa-brands fa-instagram fs-2"></i></div>
+                                    <div class="col-2"><i class="fa-brands fa-youtube fs-2"></i></div>
+                                </div>
+                            </div>
+                            <div class="col-sm-6 col-md-3 mb-2">
+                                <h4 class="text-light fw-bold">Document Format</h4>
+                                <div class="mb-3"><a href="#" class="text-decoration-none text-white animate">GST Invoice        </a></div>
+                                <div class="mb-3"><a href="#" class="text-decoration-none text-white animate">Delivery Challan   </a></div>
+                                <div class="mb-3"><a href="#" class="text-decoration-none text-white animate">Quotation          </a></div>
+                                <div class="mb-3"><a href="#" class="text-decoration-none text-white animate">Purchase Order     </a></div>
+                                <div class="mb-3"><a href="#" class="text-decoration-none text-white animate">Proforma Invoice   </a></div>
+                                <div class="mb-3"><a href="#" class="text-decoration-none text-white animate">Credit & Debit Note</a></div>
+                                <div class="mb-3"><a href="#" class="text-decoration-none text-white animate">Export Invoice     </a></div>
+                            </div>
+                            <div class="col-sm-6 col-md-3 mb-2">
+                                <h4 class="text-light fw-bold">Resources</h4>
+                                <div class="mb-1"><a href="#" class="animate text-decoration-none text-white">About Us</a></div>
+                                <div class="mb-1"><a href="#" class="animate text-decoration-none text-white">Blog & News</a></div>
+                                <div class="mb-1"><a href="#" class="animate text-decoration-none text-white">Knowledge Base</a></div>
+                                <div class="mb-1"><a href="#" class="animate text-decoration-none text-white">Feature Request</a></div>
+                                <div class="mb-1"><a href="#" class="animate text-decoration-none text-white">Testimonials</a></div>
+                                <div class="mb-1"><a href="#" class="animate text-decoration-none text-white">Partner Program</a></div>
+                                <div class="mb-1"><a href="#" class="animate text-decoration-none text-white">Industries We Serve</a></div>
+                                <div class="mb-1"><a href="#" class="animate text-decoration-none text-white">Data Migration</a></div>
+                                <div class="mb-1"><a href="#" class="animate text-decoration-none text-white">FAQ</a></div>
+                            </div>
+                            <div class="col-sm-6 col-md-3 mb-2">
+                                <h4 class="text-light fw-bold">Features</h4>
+                                <div class="mb-2"><a href="#" class="text-decoration-none text-white animate">E-Way Bill</a></div>
+                                <div class="mb-2"><a href="#" class="text-decoration-none text-white animate">E-Invoice</a></div>
+                                <div class="mb-2"><a href="#" class="text-decoration-none text-white animate">Accounting Software</a></div>
+                                <div class="mb-2"><a href="#" class="text-decoration-none text-white animate">Download App</a></div>
+                                <div class="mb-2"><a href="#" class="text-decoration-none text-white animate">Comparison</a></div>
+                                <div class="mb-2"><a href="#" class="text-decoration-none text-white animate">Go GST Bill Vs Vyapar</a></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                 <!-- Footer Section End-->
+                <!-- Footer Section -->
+                <section class="container-fluid bg-secondary text-white">
+                    <div class="container p-2">
+                        <div class="align-items-center pt-1">
+                            <p class="text-center">Copyright &copy; 2025 All Rights Reserved by Ritesh Soni</p> 
+                        </div>
+                    </div>
+                 </section>
+                 <!-- Footer Section End-->
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js" integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq" crossorigin="anonymous"></script>
+  </body>
+</html>
+<!-- dharti wayu jal agni akash -->

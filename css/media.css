@@ -1,0 +1,25 @@
+@media (min-width: 1400px) 
+{
+    .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl 
+    {
+        max-width: 1170px;
+    }
+}
+
+@media only screen and (min-width:200px) and (max-width:575px)
+{
+    .fixed-sm-b
+    {
+        position: fixed;
+        bottom: 0;
+    }
+    .btn-100
+    {
+        width: 95%;
+        margin-left: 2.5%;
+    }
+    .fs-xs
+{
+    font-size: 0.8rem;
+}
+}
